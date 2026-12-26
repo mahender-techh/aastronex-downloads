@@ -1,6 +1,10 @@
 # Aastronex Android downloads
 
-## [Download Android test APK](https://github.com/mahender-techh/aastronex-downloads/releases/download/android-test-1.0/aastronex-android-test.apk)
+## [Download Android test APK](https://github.com/mahender-techh/aastronex-downloads/releases/download/android-test-1.1/aastronex-android-test.apk)
+
+Version 1.1 includes the approved gold aastronex Om-and-lotus icon.
+
+Install this APK over version 1.0 using Package Installer. The app ID and signing certificate are unchanged, so uninstalling is not needed and app data can be preserved.
 
 Requires Android 8.0 or newer. This is a debug-signed test build, not a Play Store release.
 
@@ -16,7 +20,7 @@ Public APKs contain compiled application code and can be inspected; no secret AP
 
 An iPhone IPA is not available: compilation and signing require a Mac with Xcode, CocoaPods and an Apple development team.
 
-SHA-256: `8e406abcd492fab4dfffd22aff661df88def024c048aba82d9efc2a090a98e3f`
+SHA-256: `1ba54c559aa0907f1e63da32d50ee4f137b461d188d42e193ac91f2dad1d706f`
 
 ## Artwork attribution
 
